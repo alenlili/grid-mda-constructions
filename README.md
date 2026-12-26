@@ -1,5 +1,7 @@
 # 矩形网格上的最优混合水平检测数组
 
+**中文** · [English](README.en.md) · [中文证明](证明.md) · [Proofs in English](PROOF.en.md)
+
 **可以达到下界。** 例如 $m=2^a,\ n=2^b$，其中 $a,b\ge2$ 可独立选择。按棋盘黑白分别配置 $m,2n$ 个水平，取 $m\ne2n$。对所有 $1\le d<\min(m,2n)$，最少测试行数恰为
 
 $$
